@@ -1,0 +1,17 @@
+{
+    "app-name": "phx-showcase",
+    "app-short-name": "phx-showcase",
+    "vendor": "andreapeverelli",
+    "description": "PHX framework showcase.",
+    "version": "0.0.1",
+    "license": "GPL-3.0",
+    "domain": "showcase.andreapeverelli.com\/phx",
+    "homepage": "andreapeverelli.com\/phx",
+    "languages": "en,it",
+    "categories": "utilities",
+    "name-surname": "Andrea Peverelli",
+    "email": "ndrpeverelli@gmail.com",
+    "personal-website": "andreapeverelli.com",
+    "x": "@ndrpvrll",
+    "github": "andreapeverelli"
+}

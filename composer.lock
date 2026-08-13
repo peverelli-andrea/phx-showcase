@@ -1,0 +1,89 @@
+{
+    "_readme": [
+        "This file locks the dependencies of your project to a known state",
+        "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
+        "This file is @generated automatically"
+    ],
+    "content-hash": "7af907212e0789f009c5cefba09e4213",
+    "packages": [
+        {
+            "name": "andreapeverelli/phx-core",
+            "version": "v0.0.1",
+            "source": {
+                "type": "git",
+                "url": "https://github.com/andreapeverelli/phx-core.git",
+                "reference": "8bfcf3dda6a292076cab8967e1d342556481c087"
+            },
+            "dist": {
+                "type": "zip",
+                "url": "https://api.github.com/repos/andreapeverelli/phx-core/zipball/8bfcf3dda6a292076cab8967e1d342556481c087",
+                "reference": "8bfcf3dda6a292076cab8967e1d342556481c087",
+                "shasum": ""
+            },
+            "type": "framework",
+            "autoload": {
+                "psr-4": {
+                    "AndreaPeverelli\\PhxCore\\": "src/"
+                }
+            },
+            "license": [
+                "MIT"
+            ],
+            "authors": [
+                {
+                    "name": "Andrea Peverelli"
+                }
+            ],
+            "description": "A frontend UI framework for PHP",
+            "support": {
+                "source": "https://github.com/andreapeverelli/phx-core/tree/v0.0.1",
+                "issues": "https://github.com/andreapeverelli/phx-core/issues"
+            },
+            "time": "2026-06-14T21:20:48+00:00"
+        },
+        {
+            "name": "andreapeverelli/phx-ui",
+            "version": "v0.0.1",
+            "source": {
+                "type": "git",
+                "url": "https://github.com/andreapeverelli/phx-ui.git",
+                "reference": "12f309c83b1a21a922689c61b8e5d806a04b58e4"
+            },
+            "dist": {
+                "type": "zip",
+                "url": "https://api.github.com/repos/andreapeverelli/phx-ui/zipball/12f309c83b1a21a922689c61b8e5d806a04b58e4",
+                "reference": "12f309c83b1a21a922689c61b8e5d806a04b58e4",
+                "shasum": ""
+            },
+            "type": "library",
+            "autoload": {
+                "psr-4": {
+                    "AndreaPeverelli\\PhxUi\\": "src/"
+                }
+            },
+            "license": [
+                "MIT"
+            ],
+            "authors": [
+                {
+                    "name": "Andrea Peverelli"
+                }
+            ],
+            "description": "A collection of UI/UX components for PHP",
+            "support": {
+                "source": "https://github.com/andreapeverelli/phx-ui/tree/v0.0.1",
+                "issues": "https://github.com/andreapeverelli/phx-ui/issues"
+            },
+            "time": "2026-06-14T21:21:22+00:00"
+        }
+    ],
+    "packages-dev": [],
+    "aliases": [],
+    "minimum-stability": "stable",
+    "stability-flags": {},
+    "prefer-stable": false,
+    "prefer-lowest": false,
+    "platform": {},
+    "platform-dev": {},
+    "plugin-api-version": "2.9.0"
+}

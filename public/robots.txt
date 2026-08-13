@@ -1,0 +1,7 @@
+User-agent: *
+
+Allow: /
+
+Sitemap: https://showcase.andreapeverelli.com/phx/sitemap.xml
+
+Host: showcase.andreapeverelli.com/phx

@@ -1,0 +1,33 @@
+{
+    "name": "andreapeverelli\/phx-showcase",
+    "description": "PHX framework showcase.",
+    "type": "project",
+    "license": "GPL-3.0",
+    "autoload": {
+        "psr-4": {
+            "Andreapeverelli\\PhxShowcase\\": "src\/"
+        }
+    },
+    "authors": [
+        {
+            "name": "Andrea Peverelli",
+            "email": "ndrpeverelli@gmail.com"
+        }
+    ],
+    "minimum-stability": "stable",
+    "require": {
+        "andreapeverelli/phx-core": "^0.0.1",
+        "andreapeverelli/phx-ui": "^0.0.1"
+    },
+    "version": "0.0.1",
+    "repositories": [
+        {
+            "type": "vcs",
+            "url": "https:\/\/github.com\/andreapeverelli\/phx-core.git"
+        },
+        {
+            "type": "vcs",
+            "url": "https:\/\/github.com\/andreapeverelli\/phx-ui.git"
+        }
+    ]
+}

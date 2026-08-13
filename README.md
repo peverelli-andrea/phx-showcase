@@ -1,2 +1,2 @@
 # phx-showcase
-PHX components showcase
+PHX framework showcase.

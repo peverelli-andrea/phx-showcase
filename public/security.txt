@@ -1,0 +1,8 @@
+Contact: ndrpeverelli@gmail.com
+Contact: https://showcase.andreapeverelli.com/phx/security
+
+Expires: 2027-02-59T20:46:59Z
+
+Preferred-Languages: en,it
+
+Canonical: https://showcase.andreapeverelli.com/phx/.well-known/security.txt
