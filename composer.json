@@ -5,7 +5,7 @@
     "license": "GPL-3.0",
     "autoload": {
         "psr-4": {
-            "Andreapeverelli\\PhxShowcase\\": "src\/"
+            "AndreaPeverelli\\PhxShowcase\\": "src\/"
         }
     },
     "authors": [
@@ -14,11 +14,7 @@
             "email": "ndrpeverelli@gmail.com"
         }
     ],
-    "minimum-stability": "stable",
-    "require": {
-        "andreapeverelli/phx-core": "^0.0.1",
-        "andreapeverelli/phx-ui": "^0.0.1"
-    },
+    "minimum-stability": "dev",
     "version": "0.0.1",
     "repositories": [
         {
@@ -27,7 +23,11 @@
         },
         {
             "type": "vcs",
-            "url": "https:\/\/github.com\/andreapeverelli\/phx-ui.git"
+            "url": "https:\/\/github.com\/andreapeverelli\/phx-baselines.git"
         }
-    ]
+    ],
+    "require": {
+        "monolog/monolog": "^3.10",
+        "andreapeverelli/phx-baselines": "dev-main"
+    }
 }
